@@ -3,6 +3,8 @@
 
 # Distributed Visual Inertial Odometry
 Welcome to the Distributed Visual Inertial Odometry Wiki!
+
 This is the official repository for the code used in distributed visual-inertial odometry. The distributed visual-inertial odometry aims to use other users to detect the current user's coordinates.
+
 The project is sponsored by ICVR in ETH Zurich. If you want to cite the work, please use the following BibTex code
 
